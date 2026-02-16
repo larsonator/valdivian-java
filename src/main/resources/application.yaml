@@ -1,3 +1,22 @@
 spring:
   application:
     name: valdivian-java
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/valdivian_db
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+    # For MySQL, comment above and uncomment below:
+    # url: jdbc:mysql://localhost:3306/valdivian_db
+    # username: root
+    # password: password
+    # driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
